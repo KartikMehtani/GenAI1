@@ -1,0 +1,15 @@
+langchain
+langchain-community
+langchain-huggingface
+langchain-chroma
+chromadb
+faiss-cpu
+sentence-transformers
+beautifulsoup4
+unstructured
+pypdf
+tqdm
+pandas
+python-dotenv
+uvicorn
+ragas
