@@ -7,3 +7,5 @@ run_logs.txt
 experiment_results.csv
 *.env
 .env
+*report*.md
+*Report*.md
